@@ -12,7 +12,7 @@ export default async function MoviePage({
   if (!movie) {
     return (
       <main style={{ color: "white", background: "black", minHeight: "100vh", padding: "40px" }}>
-        Фильм не найден
+        Фильм не найден haha
       </main>
     );
   }
