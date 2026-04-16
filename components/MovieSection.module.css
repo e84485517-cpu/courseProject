@@ -1,0 +1,95 @@
+.movies{
+  display:flex;
+  flex-direction:column;
+  gap:50px;
+  padding:60px;
+}
+
+.card{
+  display:flex;
+  gap:30px;
+  align-items:center;
+  background:linear-gradient(145deg,#111,#1a1a1a);
+  padding:25px;
+  border-radius:14px;
+  transition:0.4s;
+}
+
+.card:hover{
+  box-shadow:0 0 30px rgba(214,40,40,0.6);
+  transform:translateY(-5px);
+}
+
+.poster{
+  width:180px;
+  border-radius:10px;
+  transition:0.4s;
+}
+
+.card:hover .poster{
+  transform:scale(1.08);
+}
+
+.info{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+
+.title{
+  font-size:30px;
+  font-weight:600;
+  color:#e5c8a5;
+}
+
+.meta{
+  color:#aaa;
+  font-size:15px;
+}
+
+.buttons{
+  display:flex;
+  gap:15px;
+  margin-top:10px;
+}
+
+.trailer{
+  background:#2a2a2a;
+  padding:10px 18px;
+  border-radius:8px;
+  text-decoration:none;
+  color:white;
+  transition:0.3s;
+}
+
+.trailer:hover{
+  background:#444;
+}
+
+.ticket{
+  background:#c67c2e;
+  padding:10px 18px;
+  border-radius:8px;
+  text-decoration:none;
+  color:white;
+  transition:0.3s;
+}
+
+.ticket:hover{
+  background:#e59a3c;
+  box-shadow:0 0 12px #c67c2e;
+}
+.hall{
+display:flex;
+gap:10px;
+margin-top:8px;
+align-items:center;
+}
+
+.time{
+background:#eee;
+color:black;
+padding:4px 10px;
+border-radius:6px;
+font-size:14px;
+}

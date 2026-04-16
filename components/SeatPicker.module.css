@@ -1,0 +1,40 @@
+.wrapper{
+  text-align:center;
+  margin-top:50px;
+}
+
+.screen{
+  width:400px;
+  margin:20px auto;
+  padding:10px;
+  background:#ddd;
+  border-radius:10px;
+}
+
+.seats{
+  display:grid;
+  grid-template-columns:repeat(8,40px);
+  gap:10px;
+  justify-content:center;
+}
+
+.seat{
+  width:40px;
+  height:40px;
+  background:#ccc;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.selected{
+  background:#c67c2e;
+}
+
+.buy{
+  margin-top:30px;
+  padding:10px 20px;
+  border:none;
+  background:#c67c2e;
+  color:white;
+  border-radius:6px;
+}

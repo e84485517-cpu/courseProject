@@ -1,0 +1,73 @@
+.booking-page {
+  min-height: 100vh;
+  background: #0b0b0b;
+  color: white;
+  text-align: center;
+  padding: 40px;
+}
+
+.title {
+  font-size: 36px;
+  margin-bottom: 30px;
+}
+
+.screen {
+  background: linear-gradient(to right, #444, #999);
+  height: 40px;
+  margin: 20px auto;
+  width: 60%;
+  border-radius: 10px;
+  color: black;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.seats {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 10px;
+  max-width: 400px;
+  margin: 30px auto;
+}
+
+.seat {
+  width: 40px;
+  height: 40px;
+  background: #222;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.seat:hover {
+  background: red;
+}
+
+.selected {
+  background: red;
+}
+
+.taken {
+  background: #555;
+  cursor: not-allowed;
+}
+
+.info {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+.pay-btn {
+  margin-top: 20px;
+  padding: 12px 30px;
+  background: red;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
