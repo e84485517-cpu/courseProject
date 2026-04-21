@@ -1,34 +1,80 @@
-.navbar{
-  background:#7b0d07;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  padding:15px 60px;
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 20px 40px;
+  background: #7a0c0c;
 }
 
-.logo{
-  font-size:32px;
-  font-weight:bold;
-  color:white;
-  padding:10px 20px;
-  border:4px solid gold;
-  border-radius:6px;
-  box-shadow:0 0 15px gold;
-  letter-spacing:2px;
+
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+  color: white;
+
+  text-shadow:
+    0 0 5px white,
+    0 0 10px white,
+    0 0 20px #ff0000,
+    0 0 40px #ff0000;
+
+  animation: glow 2s ease-in-out infinite alternate;
 }
 
-.menu{
-  display:flex;
-  gap:30px;
+.links {
+  display: flex;
+  gap: 30px;
 }
 
-.menu a{
-  color:#f5b96b;
-  font-size:18px;
-  text-decoration:none;
-  transition:0.3s;
+.links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
 }
 
-.menu a:hover{
-  color:white;
+.links a:hover {
+  color: #ff4d4d;
+}
+
+@keyframes glow {
+  from {
+    text-shadow:
+      0 0 5px white,
+      0 0 10px white,
+      0 0 20px #ff0000;
+  }
+  to {
+    text-shadow:
+      0 0 10px white,
+      0 0 20px white,
+      0 0 40px #ff0000,
+      0 0 60px #ff0000;
+  }
+}
+.links a {
+  position: relative;
+  padding-bottom: 5px;
+}
+
+.links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+
+  width: 0%;
+  height: 2px;
+
+  background: #ff0000;
+  transition: 0.3s;
+}
+
+.links a:hover::after {
+  width: 100%;
+}
+
+.active::after {
+  width: 100%;
 }

@@ -1,0 +1,45 @@
+.overlay{
+  position: fixed;
+  inset: 0;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  animation: fadeOut 3.2s forwards;
+}
+
+.hide{
+  animation: fadeOut 1s forwards;
+}
+
+.logo{
+  font-size: 56px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  color: #fff;
+  display: flex;
+}
+
+.logo span{
+  opacity: 0;
+  transform: translateY(20px) scale(0.9);
+  animation: letterIn 0.6s forwards;
+}
+
+@keyframes letterIn{
+  to{
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    text-shadow:
+      0 0 10px #fff,
+      0 0 20px #ff0000,
+      0 0 40px #ff0000;
+  }
+}
+
+@keyframes fadeOut{
+  0%{ opacity: 1; }
+  80%{ opacity: 1; }
+  100%{ opacity: 0; visibility: hidden; }
+}

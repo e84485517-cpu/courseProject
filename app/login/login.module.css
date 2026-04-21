@@ -1,0 +1,92 @@
+.overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.8);
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+
+.modal{
+  background:#111;
+  padding:30px;
+  border-radius:15px;
+  width:340px;
+
+  position:relative;
+  text-align:center;
+
+  box-shadow:0 10px 40px rgba(0,0,0,0.6);
+}
+
+.close{
+  position:absolute;
+  right:10px;
+  top:10px;
+  background:none;
+  border:none;
+  color:#aaa;
+  font-size:18px;
+  cursor:pointer;
+}
+
+.title{
+  margin-bottom:20px;
+}
+
+
+.input{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border-radius:8px;
+  border:1px solid #333;
+  background:#1a1a1a;
+  color:white;
+}
+
+.passwordBox{
+  position:relative;
+}
+
+.eye{
+  position:absolute;
+  right:10px;
+  top:50%;
+  transform:translateY(-50%);
+  cursor:pointer;
+}
+
+
+.options{
+  text-align:left;
+  font-size:14px;
+  margin:10px 0;
+}
+
+.button{
+  width:100%;
+  padding:12px;
+  background:#c62828;
+  color:white;
+  border:none;
+  border-radius:8px;
+  margin-top:10px;
+  cursor:pointer;
+}
+
+.button:hover{
+  background:#a91f1f;
+}
+
+.register{
+  margin-top:15px;
+  font-size:14px;
+}
+
+.register span{
+  color:#ff4d4d;
+  cursor:pointer;
+}

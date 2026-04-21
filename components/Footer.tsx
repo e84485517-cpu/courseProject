@@ -1,37 +1,37 @@
-<footer className={styles.footer}>
+import styles from "./Footer.module.css";
+import Link from "next/link";
 
-<div className={styles.footerLeft}>
+export default function Footer() {
+  return (
+    <footer className={styles.footer}>
 
-<h3>Основное</h3>
+      <div className={styles.top}>
 
-<p>Афиша</p>
-<p>Расписание</p>
-<p>О нас</p>
+        
+        <div className={styles.block}>
+          <h3 className={styles.title}>Основное</h3>
+          <Link href="/" className={styles.link}>Афиша</Link>
+          <Link href="/schedule" className={styles.link}>Расписание</Link>
+          <Link href="/about" className={styles.link}>О нас</Link>
+        </div>
 
-</div>
+        
+        <div className={styles.block}>
+          <h3 className={styles.title}>Способы оплаты</h3>
 
+          <div className={styles.payments}>
+            <img src="/visa.png" alt="visa" />
+            <img src="/mbank.png" alt="mbank" />
+          </div>
+        </div>
 
-<div className={styles.footerRight}>
+      </div>
 
-<h3>Способы оплаты</h3>
+      
+      <div className={styles.bottom}>
+        <span>© 2026 CinemaElnura</span>
+      </div>
 
-<div className={styles.payments}>
-
-<img src="/payments/mbank.png" alt="Mbank"/>
-
-<img src="/payments/mastercard.png" alt="Mastercard"/>
-
-<img src="/payments/visa.png" alt="Visa"/>
-
-</div>
-
-</div>
-
-
-<div className={styles.bottom}>
-
-<p>© 2026 CinemaElnura</p>
-
-</div>
-
-</footer>
+    </footer>
+  );
+}

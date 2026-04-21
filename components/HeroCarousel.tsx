@@ -1,76 +1,51 @@
 "use client";
 
-import { movies } from "@/data/movies";
-import Link from "next/link";
 import { useState, useEffect } from "react";
+import { movies } from "@/data/movies";
 import styles from "./HeroCarousel.module.css";
 
 export default function HeroCarousel() {
 
   const [index, setIndex] = useState(0);
-
   useEffect(() => {
     const interval = setInterval(() => {
       setIndex((prev) => (prev + 1) % movies.length);
-    }, 4000);
+    }, 2500);
 
     return () => clearInterval(interval);
   }, []);
 
-  const movie = movies[index];
-
-  const prevSlide = () => {
-    setIndex((index - 1 + movies.length) % movies.length);
-  };
-
-  const nextSlide = () => {
-    setIndex((index + 1) % movies.length);
-  };
-
   return (
-    <section className={styles.hero}>
+    <div className={styles.carousel}>
 
-      <img
-        src={movie.poster}
-        className={styles.background}
-      />
+      {movies.map((movie, i) => {
 
-      <div className={styles.overlay}></div>
+        const position =
+          (i - index + movies.length) % movies.length;
 
-      <button className={styles.left} onClick={prevSlide}>
-        ‹
-      </button>
+        const centered =
+          position > movies.length / 2
+            ? position - movies.length
+            : position;
 
-      <button className={styles.right} onClick={nextSlide}>
-        ›
-      </button>
+        return (
+          <div
+            key={movie.id}
+            className={styles.card}
+            style={{
+              transform: `
+                translateX(${centered * 160}px)
+                scale(${centered === 0 ? 1.25 : 0.85})
+              `,
+              opacity: centered === 0 ? 1 : 0.5,
+              zIndex: centered === 0 ? 3 : 1,
+            }}
+          >
+            <img src={movie.poster} />
+          </div>
+        );
+      })}
 
-      <div className={styles.content}>
-
-        <h1>{movie.title}</h1>
-
-        <p>
-          {movie.genre} ⭐ {movie.rating}
-        </p>
-
-        <div className={styles.buttons}>
-
-          <Link href={`/movie/${movie.id}`}>
-            <button className={styles.watch}>
-              ▶ Смотреть трейлер
-            </button>
-          </Link>
-
-          <Link href="/booking">
-            <button className={styles.ticket}>
-              🎟 Купить билет
-            </button>
-          </Link>
-
-        </div>
-
-      </div>
-
-    </section>
+    </div>
   );
 }

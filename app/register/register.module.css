@@ -1,0 +1,39 @@
+.container{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+.card{
+  background:#111;
+  padding:30px;
+  border-radius:12px;
+  width:300px;
+  text-align:center;
+}
+
+input{
+  width:100%;
+  margin:10px 0;
+  padding:10px;
+  border-radius:6px;
+  border:1px solid #333;
+  background:#1a1a1a;
+  color:white;
+}
+
+button{
+  width:100%;
+  padding:10px;
+  background:#c62828;
+  color:white;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.error{
+  color:red;
+  margin-top:10px;
+}

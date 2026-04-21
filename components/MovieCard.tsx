@@ -1,49 +1,37 @@
 "use client";
 
-import { useState } from "react";
 import Link from "next/link";
 import styles from "./MovieCard.module.css";
 
-type Movie = {
-  id: number;
-  title: string;
-  genre: string;
-  rating: number;
-  poster: string;
-  backdrop: string;
-  trailer: string;
-};
-
-type Props = {
-  movie: Movie;
-};
-
-export default function MovieCard({ movie }: Props) {
-  const [hover, setHover] = useState(false);
-
+export default function MovieCard({ movie }: any) {
   return (
-    <Link href={`/movie/${movie.id}`}>
-      <div
-        className={styles.card}
-        onMouseEnter={() => setHover(true)}
-        onMouseLeave={() => setHover(false)}
-      >
+    <Link href={`/movie/${movie.id}`} className={styles.card}>
 
-        {!hover && (
-          <img src={movie.poster} alt={movie.title} />
-        )}
+      <img
+        src={movie.poster}
+        className={styles.image}
+      />
 
-        {hover && (
-          <iframe
-            src={movie.trailer}
-            allowFullScreen
-          />
-        )}
+      <div className={styles.info}>
 
-        <h3>{movie.title}</h3>
-        <p>⭐ {movie.rating}</p>
+        <h2 className={styles.title}>
+          {movie.title}
+        </h2>
+
+        <p className={styles.rating}>
+          ⭐ {movie.rating} • {movie.genre} • {movie.age}
+        </p>
+
+        <div className={styles.hall}>
+          🎬 Зал 5: 15:45 17:50
+        </div>
+
+        <div className={styles.hall}>
+          ⭐ VIP: 13:45 15:45 17:45
+        </div>
 
       </div>
+
     </Link>
   );
 }

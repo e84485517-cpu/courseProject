@@ -12,8 +12,6 @@ export default function Schedule() {
       <h2 className="text-3xl glow-text mb-5">
         Расписание
       </h2>
-
-      {/* Дни */}
       <div className="flex gap-3 mb-5">
         {days.map((day, i) => (
           <button
@@ -29,8 +27,6 @@ export default function Schedule() {
           </button>
         ))}
       </div>
-
-      {/* Сеансы */}
       <div className="bg-black p-5 rounded-xl border border-red-700">
         <p>Фильм: Ужасы</p>
 
