@@ -29,23 +29,18 @@ export default function RegisterPage() {
       <div className={styles.card}>
         <h2>Регистрация</h2>
 
-        <input
-          placeholder="Email"
-          value={email}
-          onChange={(e) => setEmail(e.target.value)}
-        />
+        <div className={styles.wrapper}>
+  <div className={styles.form}>
 
-        <input
-          placeholder="Пароль"
-          type="password"
-          value={password}
-          onChange={(e) => setPassword(e.target.value)}
-        />
+    <input className={styles.input} placeholder="Email" />
+    <input className={styles.input} placeholder="Пароль" />
 
-        <button onClick={handleRegister}>
-          Зарегистрироваться
-        </button>
+    <button className={styles.button}>
+      Зарегистрироваться
+    </button>
 
+  </div>
+</div>
         {message && <p className={styles.error}>{message}</p>}
       </div>
     </div>

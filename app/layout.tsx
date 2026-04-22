@@ -3,6 +3,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { Poppins } from "next/font/google";
 import Welcome from "@/components/Welcome";
+import BgMusic from "@/components/BgMusic";
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -25,6 +26,7 @@ export default function RootLayout({
       </head>
 
       <body className={poppins.className}>
+        <BgMusic />
   <Welcome />   
   <Navbar />
   {children}
